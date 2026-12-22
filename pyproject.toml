@@ -4,20 +4,27 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "manjeet-aura-ai"
-version = "1.0.2"
-description = "Universal Aura AI Python client (import manjeet.aura.ai)"
+version = "2.0.1"
+description = "Universal Aura AI Python package (import manjeet.aura.ai) with structured responses, code_only mode, and multi-language code_language support."
 readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
     {name = "Manjeet Yadav"}
 ]
+keywords = ["ai", "python", "aura-ai", "code-generator", "gemini", "assistant"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
     "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Code Generators",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/pythonplus01-aura/manjeet-aura-ai"
+Documentation = "https://github.com/pythonplus01-aura/manjeet-aura-ai#readme"
 
 [tool.setuptools.packages.find]
 where = ["."]
